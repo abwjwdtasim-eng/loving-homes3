@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>الخدمات</title>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background:linear-gradient(white, #5a5f3a);
+}
+
+.service{
+border:1px solid #ccc;
+padding:15px;
+margin:10px;
+cursor:pointer;
+width:250px;
+margin-left:auto;
+margin-right:auto;
+background:white;
+}
+
+.price{
+display:none;
+color:rgb(178, 114, 114);
+font-weight:bold;
+}
+
+button{
+margin-top:20px;
+padding:10px 20px;
+background:rgb(159, 161, 159);
+color:white;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+<script>
+function showPrice(id){
+var price=document.getElementById(id);
+
+if(price.style.display==="none"){
+price.style.display="block";
+}else{
+price.style.display="none";
+}
+}
+</script>
+
+</head>
+
+<body>
+<div class="logo">
+<a href="index.html">
+<img src="https://copilot.microsoft.com/th/id/BCO.5d25a8f1-d88a-42c3-9d8d-8a0a2e00702d.png" alt="Loving Homes Logo" width="150">
+</a>
+</div>
+<h1>خدماتنا</h1>
+
+<div class="service" onclick="showPrice('p1')">
+صالة الحلاقة والعناية بالكلاب
+<p id="p1" class="price">السعر: 10 دنانير</p>
+</div>
+
+<div class="service" onclick="showPrice('p2')">
+مناطق لعب آمنة
+<p id="p2" class="price">السعر: 5 دنانير</p>
+</div>
+
+<div class="service" onclick="showPrice('p3')">
+تمشية يومية للكلاب
+<p id="p3" class="price">السعر: 2 دينار</p>
+</div>
+
+<div class="service" onclick="showPrice('p4')">
+مراقبة مستمرة للحيوانات
+<p id="p4" class="price">السعر: 20 دينار</p>
+</div>
+
+<div class="service" onclick="showPrice('p5')">
+رعاية بيطرية عند الحاجة
+<p id="p5" class="price">السعر: 50 دينار</p>
+</div>
+
+<br>
+
+<a href="index.html">
+<button>العودة للصفحة الرئيسية</button>
+</a>
+
+</body>
+</html>
